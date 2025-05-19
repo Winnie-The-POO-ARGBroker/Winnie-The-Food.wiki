@@ -1,9 +1,24 @@
-<h1 align='center' >Proyecto Final ABP - FullStack I </h1>
-<h2 align='center' >📖 Casos de uso</h2>
-<h3>CU01 - Crear nueva receta</h3>
 
-A través del siguiente <a href="https://github.com/Winnie-The-POO-ARGBroker/Winnie-The-Food/blob/main/docs/CU01%20Crear%20nueva%20receta.pdf" target="_blank">enlace</a> se puede acceder al CU01 - Crear nueva receta. 
+<h1 align="center">🍽️ Proyecto Final ABP - FullStack I</h1>
 
-<h3>CU02 - Registro</h3>
+<h2 align="center">📖 Casos de Uso</h2>
 
-A través del siguiente <a href="https://github.com/Winnie-The-POO-ARGBroker/Winnie-The-Food/blob/main/docs/CU02%20Registro.pdf" target="_blank">enlace</a> se puede acceder al CU02 - Registro. 
+---
+
+### 📝 CU01 - Crear nueva receta  
+Accedé al caso de uso **CU01 - Crear nueva receta** a través del siguiente  
+👉 [Enlace al documento (PDF)](https://github.com/Winnie-The-POO-ARGBroker/Winnie-The-Food/blob/main/docs/CU01%20Crear%20nueva%20receta.pdf)
+
+---
+
+### 📝 CU02 - Registro  
+Accedé al caso de uso **CU02 - Registro** desde el siguiente  
+👉 [Enlace al documento (PDF)](https://github.com/Winnie-The-POO-ARGBroker/Winnie-The-Food/blob/main/docs/CU02%20Registro.pdf)
+
+---
+
+### 📋 CU03 - Gestionar Recetas  
+Accedé al caso de uso **CU03 - Gestionar Recetas** mediante el siguiente  
+👉 [Enlace al documento (PDF)](https://github.com/Winnie-The-POO-ARGBroker/Winnie-The-Food/blob/main/docs/CU03%20Gestionar%20Recetas.docx.pdf)
+
+---
