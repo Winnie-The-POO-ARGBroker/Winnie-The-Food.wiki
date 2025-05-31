@@ -12,7 +12,7 @@ Accedé al caso de uso **CU01 - Crear nueva receta** a través del siguiente lin
 
 ---
 
-### 📝 CU02 - Registro  
+### 📝 CU02 - Registrar usuario
 Accedé al caso de uso **CU02 - Registro** desde el siguiente link 
 
 👉 [Enlace al documento (PDF)](https://github.com/Winnie-The-POO-ARGBroker/Winnie-The-Food/blob/main/docs/CU02%20Registro.pdf)
