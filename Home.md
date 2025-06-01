@@ -52,7 +52,7 @@ Desarrollar una aplicación web que permita al usuario planificar comidas, acced
 </div>
 
 <h2 align='center'>🆕 Novedades del Equipo 🆕</h2>
-Winnie The POO (Programación Orientada a Objetos) evolucionó para convertirse en Winnie The Food, donde crearemos nuestra nueva aplicación web, con nuevos integrantes como Rodrigo Valdez y Gisele Lavisse, y dejando en el camino a antiguos compañeros. Este nuevo desafío lo enfrentamos con más entusiasmo que nunca y con el compromiso de dar lo mejor de nosotros en cada paso del camino.
+Winnie The POO evolucionó para convertirse en Winnie The Food, donde crearemos nuestra nueva aplicación web, con nuevos integrantes como Rodrigo Valdez y Gisele Lavisse, y dejando en el camino a antiguos compañeros. Este nuevo desafío lo enfrentamos con más entusiasmo que nunca y con el compromiso de dar lo mejor de nosotros en cada paso del camino.
 
 <br>
 
