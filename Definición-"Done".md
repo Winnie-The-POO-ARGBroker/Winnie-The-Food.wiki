@@ -2,30 +2,42 @@
 
 🧑‍🍳 **Proyecto Final ABP - FullStack I**
 
-## 📚 Casos de Uso
+---
+
+## Una funcionalidad y/o corrección se considera lista cuando cumple con los siguientes criterios:
 
 ---
 
-### 📄 CU01 - Crear nueva receta
+### 🧑🏼‍💻 Codificación individual
 
-Accedé al caso de uso **CU01 - Crear nueva receta** a través del siguiente link:
+* La funcionalidad fue desarrollada por el responsable asignado en una rama individual.
+* Se siguieron los lineamientos de estilo y convenciones de codificación del equipo/proyecto.
 
-🔗 [Enlace al documento (PDF)](URL_DEL_PDF_CU01)
+### 🗺️ Diseño y maquetado
 
----
+* Se aplicó correctamente el header y footer definidos para el proyecto.
+* El diseño cumple con los requisitos de UI/UX establecidos.
 
-### 🧑 CU02 - Registrar usuario
+### 🆗 Validación técnica
 
-Accedé al caso de uso **CU02 - Registro** desde el siguiente link:
+* El código HTML/CSS pasó la validación del W3C Validator sin errores.
+* No se generan advertencias críticas en consola al ejecutar la funcionalidad.
 
-🔗 [Enlace al documento (PDF)](URL_DEL_PDF_CU02)
+### 🙇🏼‍♂️ Revisión cruzada
+Otro integrante del equipo realizó una peer review y validó:
 
----
+* Correcto funcionamiento.
+* Adecuación al diseño.
+* Legibilidad y calidad del código.
 
-### 📋 CU03 - Gestionar Recetas
+### ⬆️ Control de Versiones
 
-Accedé al caso de uso **CU03 - Gestionar Recetas** mediante el siguiente link:
+La rama fue correctamente integrada al entorno correspondiente mediante un pull request aprobado.
 
-🔗 [Enlace al documento (PDF)](URL_DEL_PDF_CU03)
+### 📑 Documentación
 
----
+Se actualizó, si era necesario, la documentación del proyecto (README, comentarios en el código, instrucciones de uso, etc.).
+
+### 💻 Listo para producción, si corresponde
+
+Está listo para ser desplegado a producción, o ya fue desplegado y verificado en el entorno final.
