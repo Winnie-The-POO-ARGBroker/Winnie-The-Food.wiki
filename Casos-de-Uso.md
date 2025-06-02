@@ -8,20 +8,20 @@
 ### 📝 CU01 - Registrar usuario  
 Accedé al caso de uso **CU01 - Registrar usuario** a través del siguiente link
 
-👉 [Enlace al documento (PDF)](https://github.com/Winnie-The-POO-ARGBroker/Winnie-The-Food/blob/main/docs/CU01%20Registrar%20usuario.pdf)
+👉 [Enlace al documento (PDF)]()
 
 ---
 
-### 📝 CU02 - Registrar usuario
+### 📝 CU02 - Crear nueva receta
 Accedé al caso de uso **CU02 - Registro** desde el siguiente link 
 
-👉 [Enlace al documento (PDF)](https://github.com/Winnie-The-POO-ARGBroker/Winnie-The-Food/blob/main/docs/CU02%20Registro.pdf)
+👉 [Enlace al documento (PDF)]()
 
 ---
 
-### 📋 CU03 - Gestionar Recetas  
+### 📋 CU03 - Gestionar receta
 Accedé al caso de uso **CU03 - Gestionar Recetas** mediante el siguiente link  
 
-👉 [Enlace al documento (PDF)](https://github.com/Winnie-The-POO-ARGBroker/Winnie-The-Food/blob/main/docs/CU03%20Gestionar%20Recetas.docx.pdf)
+👉 [Enlace al documento (PDF)]()
 
 ---
