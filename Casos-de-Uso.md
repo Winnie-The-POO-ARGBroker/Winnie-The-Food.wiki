@@ -5,10 +5,10 @@
 
 ---
 
-### 📝 CU01 - Crear nueva receta  
-Accedé al caso de uso **CU01 - Crear nueva receta** a través del siguiente link
+### 📝 CU01 - Registrar usuario  
+Accedé al caso de uso **CU01 - Registrar usuario** a través del siguiente link
 
-👉 [Enlace al documento (PDF)](https://github.com/Winnie-The-POO-ARGBroker/Winnie-The-Food/blob/main/docs/CU01%20Crear%20nueva%20receta.pdf)
+👉 [Enlace al documento (PDF)](https://github.com/Winnie-The-POO-ARGBroker/Winnie-The-Food/blob/main/docs/CU01%20Registrar%20usuario.pdf)
 
 ---
 
