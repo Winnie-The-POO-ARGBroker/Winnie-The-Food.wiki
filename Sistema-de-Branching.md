@@ -1,6 +1,8 @@
-# Sistema de Branching del Proyecto
+<h1 align='center' >Proyecto Final ABP - FullStack I </h1>
+<h2 align='center' >🔀 Sistema Branching</h2>
 
-## 🔀 Ramas existentes
+
+## 𖣂 Ramas existentes
 
 * `main`: rama estable con el código listo para producción.
 * `Nombre del Integrante`: ramas individuales para desarrollo de cada integrante.
