@@ -1,4 +1,4 @@
 <h1 align='center' >Proyecto Final ABP - FullStack I </h1>
 <h2 align='center' >📚 Diagrama de Clase</h2>
 <br>
-A través del siguiente <a href="---" target="_blank">enlace</a> se puede acceder al diagrama propuesto.
+A través del siguiente <a href="[---](https://github.com/Winnie-The-POO-ARGBroker/Winnie-The-Food/blob/main/docs/Diagrama%20de%20clase.pdf)" target="_blank">enlace</a> se puede acceder al diagrama propuesto.
