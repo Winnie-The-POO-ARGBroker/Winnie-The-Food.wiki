@@ -1,12 +1,8 @@
-# 📘 Definición DONE (DoD)
+<h1 align='center' >Proyecto Final ABP - FullStack I </h1>
+<h2 align='center' >Definición Done ✅</h2>
 
-🧑‍🍳 **Proyecto Final ABP - FullStack I**
+Una funcionalidad y/o corrección se considera lista cuando cumple con los siguientes criterios:
 
----
-
-## Una funcionalidad y/o corrección se considera lista cuando cumple con los siguientes criterios:
-
----
 
 ### 🧑🏼‍💻 Codificación individual
 
