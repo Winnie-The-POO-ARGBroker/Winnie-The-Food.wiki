@@ -2,8 +2,11 @@
 <h2 align='center' >📖 Diagramas BDA</h2>
 <br>
 
-### De paquete
-A través del siguiente <a href="https://drive.google.com/file/d/15DrYdHS-jeA0XmxS8c6-q12U7LyeX7JX/view?usp=sharing" target="_blank">enlace</a> se puede acceder al diagrama de clase propuesto.
+### DER
+A través del siguiente <a href="https://drive.google.com/file/d/1qPsgyGmvlz_X10uR2CMb8gY0s-z3ZW4W/view?usp=drive_link" target="_blank">enlace</a> se puede acceder al diagrama propuesto.
 
-### De clase
-A través del siguiente <a href="https://drive.google.com/file/d/1RIFoHz-Z3eYozR4HbmiTztYUO0Y-K7Pg/view?usp=sharing" target="_blank">enlace</a> se puede acceder al diagrama de clase propuesto.
+### Lógico
+A través del siguiente <a href="https://drive.google.com/file/d/1ltwG-D_evEIEfORrxTu8nnWW1Y7C9IgY/view?usp=drive_link" target="_blank">enlace</a> se puede acceder al diagrama propuesto.
+
+### Script
+A través del siguiente <a href="https://drive.google.com/file/d/1-glFhTdvcyl0NFp8EtqpgTYeflmvc8JP/view?usp=drive_link" target="_blank">enlace</a> se puede acceder al script propuesto.
