@@ -8,23 +8,23 @@
 ### 📝 CU01 - Registrar nuevo usuario  
 Accedé al caso de uso **CU01 - Registrar nuevo usuario  ** a través del siguiente link
 
-📌 [Modelado CU](https://drive.google.com/file/d/1F7BYF-VTKvxSb3pQYQqb-p0ZId8rY7C7/view?usp=sharing)
-📄 [Descripción CU](https://github.com/Winnie-The-POO-ARGBroker/Winnie-The-Food/blob/main/docs/CU01%20Registrar%20usuario.pdf)
+📌 [Modelado CU](https://drive.google.com/file/d/1Z4bvHEuyKXg6G-O2HX77K8pK-RDIDmt_/view?usp=sharing)
+📄 [Descripción CU](https://docs.google.com/document/d/1EdwlQlnFbqd87lJ6xod42Rv8qEryRWPi/edit?usp=sharing&ouid=118163634843107488555&rtpof=true&sd=true)
 
 ---
 
-### 📝 CU02 - Crear nueva receta
-Accedé al caso de uso **CU02 - Crear nueva receta** desde el siguiente link 
+### 📝 CU02 - Iniciar sesión
+Accedé al caso de uso **CU02 - Iniciar sesión** desde el siguiente link 
 
-📌 [Modelado CU](https://drive.google.com/file/d/1FWBLBk-YZq2Q0cTD9f7wzOee8bGnwD-B/view?usp=sharing)
-📄 [Descripción CU](https://github.com/Winnie-The-POO-ARGBroker/Winnie-The-Food/blob/main/docs/CU02%20Crear%20nueva%20receta.pdf)
+📌 [Modelado CU](https://drive.google.com/file/d/1-bE5IwvFSII1hDVV0ONiZddx65jr0Fzf/view?usp=sharing)
+📄 [Descripción CU](https://drive.google.com/file/d/1lkPmTtVymy8K3n6Sumpmjjkn5A80RZGp/view?usp=sharing)
 
 ---
 
-### 📋 CU03 - Iniciar sesión
-Accedé al caso de uso **CU03 - Iniciar sesión** mediante el siguiente link  
+### 📋 CU03 - Crear nueva receta
+Accedé al caso de uso **CU03 - Crear nueva receta** mediante el siguiente link  
 
-📌 [Modelado CU](https://drive.google.com/file/d/1d-ndfD0zbvmI-SSKMLuo63Ky_LGSNNuy/view?usp=sharing)
-📄 [Descripción CU](https://github.com/Winnie-The-POO-ARGBroker/Winnie-The-Food/blob/main/docs/CU03%20Gestionar%20receta.pdf)
+📌 [Modelado CU](https://drive.google.com/file/d/1KO4EBOwnhNTk5BCIC8qJHtcaZ90ErWkU/view?usp=sharing)
+📄 [Descripción CU](https://docs.google.com/document/d/1JoQcrmzw7-oGuN8T2qsqkqLTYvcAPSEf/edit?usp=sharing&ouid=118163634843107488555&rtpof=true&sd=true)
 
 ---
